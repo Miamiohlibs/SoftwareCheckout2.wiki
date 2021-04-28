@@ -16,7 +16,9 @@ Overall, it's gone pretty well, though a lot of slowness in learning how to use 
   * AdobeService will call on LibCalRepo and AdobeRepo methods to fetch, compare, and update Adobe Data
   * AdobeService will be the model for services for future vendors
 
-## Questions for Jerred: any suggestions about the restructuring or the main new files:
-* models/AdobeApi
-* repositories/AdobeRepository
-* models/LibCalApi
+## Questions for Jerred: 
+* any suggestions about the restructuring or the main new files:
+  * models/AdobeApi
+  * repositories/AdobeRepository
+  * models/LibCalApi
+* I have a bunch of “little” classes like the Throttle and Utils — I wonder where things like that ought to live. Currently, they are still in “classes” but I’m sure they’ll want to move.
