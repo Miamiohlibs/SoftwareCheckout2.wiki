@@ -1,3 +1,24 @@
+# Update: 2021-05-12
+
+Current best branch: v2
+
+Work in the past week:
+* replaced the "sleep" module with a local function so Docker will load
+* set up a localhost database to track known emails & uniqnames & implemented its use in the Adobe Service
+* built the Jamf Api, Repo, and Service
+
+## What's next: 
+* add in the scheduler component
+* regularize some method names & argument order to be more similar between the Adobe and Jamf repositories
+* update the documentation to reflect recent changes
+* test with the AWS database instead of localhost
+* Docker? 
+* live test on the server next week? 
+
+## Questions for Jerred:
+* Right now, each service (Adobe, Jamf) downloads a fresh copy of the full alias/email database every time the service runs (which may be every 15 minutes or so). That seems silly. Maybe redis would solve this, maybe there's a way to make the local-memory version available between services? 
+* How do we want to set up the scheduler? 
+
 # Update: 2021-05-04
 
 Current best branch: v2
