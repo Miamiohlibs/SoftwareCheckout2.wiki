@@ -1,3 +1,22 @@
+# Update: 2021-05-26
+
+Current best branch: v2
+
+Work in the past fortnight:
+* discovered that we'd have to create user accounts for many users on Jamf, so some of the "we only care about the email addresses" methodologies from the Adobe patterns didn't carry over well. Created additional JamfRepository functionality to handle, e.g.
+  * [EmailConverterRepository](https://github.com/Miamiohlibs/SoftwareCheckout2/blob/v2/repositories/EmailConverterRepository.js).updateObjectsWithAuthEmails()
+  * and some user creation and deletion methods in JamfRepo and JamfApi
+* built [jamfService](https://github.com/Miamiohlibs/SoftwareCheckout2/blob/v2/services/jamfService.js)
+* worked on mounting the app on the server, currently stuck on getting the Jamf calls to work due to some certificate issues. I'm working with Pat (library) and Clint(IT) to resolve what we need to do there. 
+* I haven't gotten the AWS documentDB database to connect from the server yet; connection always times out. 
+
+## What's next:
+* resolving documentDb & Jamf connection issues
+
+## Questions for Jerred:
+* I think I'm going to need your help to figure out the documentDb connection issue
+
+
 # Update: 2021-05-12
 
 Current best branch: v2
