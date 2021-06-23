@@ -12,3 +12,4 @@ Links:
 * Adobe Developer Console: https://console.adobe.io/projects
   * Manage API keys and Certs
   * certs expire once a year -- next one expires March 15, 2022
+* Miami instance deployed to: ulblwebp11:/opt/SoftwareCheckout/
